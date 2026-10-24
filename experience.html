@@ -11,13 +11,14 @@
     <header>
       <div class="nav-container">
         <a href="index.html" class="site-title">Mohit Gumber</a>
-        <nav>
+        <nav aria-label="Main navigation">
           <ul>
-            <li><a href="index.html">About</a></li>
-            <li><a href="projects.html">Reels &amp; Events</a></li>
-            <li><a href="experience.html" class="active">Experience</a></li>
-            <li><a href="tech.html">Tech Background</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio/">Portfolio</a></li>
+            <li><a href="tech/">Tech</a></li>
+            <li><a href="experience.html" class="active" aria-current="page">Experience</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://heresmohit.bearblog.dev/" target="_blank" rel="noopener noreferrer" class="external">Blog</a></li>
           </ul>
         </nav>
       </div>
@@ -26,8 +27,9 @@
     <main>
       <section>
         <h1>Experience</h1>
-        <p class="subtitle">Community coordination, event production, social growth, and software engineering.</p>
+        <p class="subtitle">Community coordination, event production, social growth, and software engineering. &bull; <a href="mohit-gumber-resume.pdf" download>Download Resume (PDF) &darr;</a></p>
 
+        <h2>Work History</h2>
         <div class="card-list">
           <!-- Role 1: Improv Lore -->
           <article class="card">
@@ -72,16 +74,34 @@
             </ul>
           </article>
 
-          <!-- Role 4: Société Générale -->
+          <!-- Role 4: Société Générale (Full-time) -->
           <article class="card">
             <div class="card-header">
               <h3 class="card-title">Société Générale</h3>
               <span class="card-meta">Sep 2024 &ndash; Sep 2026 &bull; Bengaluru</span>
             </div>
-            <p><em>Software Engineer, Technical Lead on Concerto</em></p>
+            <p><em>Software Engineer</em></p>
             <ul>
-              <li>Tech lead for Concerto, a quarterly control certification platform used by finance teams in Paris and other offices (Java, Spring Boot, React, PostgreSQL).</li>
-              <li>Technical contact for its month-long quarterly campaign, with 2,000 employees using it live. Handled production deployment, data backup and live issues.</li>
+              <li>Co-developed and maintained a portfolio of ~14 enterprise applications across Jira-based agile sprints; handled Kubernetes deployments across dev, integration, and production environments.</li>
+              <li>Engineered Concerto (Java 21, Spring Boot, React, PostgreSQL), the quarterly control certification platform used by accounting teams in Paris and global offices. Built and evolved its multi-level certification workflow (employee verification, manager approval or anomaly flagging, escalation up the management chain).</li>
+              <li>Developed anomaly views and KRI aggregation across multiple business entities per department, rolling up the management hierarchy.</li>
+              <li>Built autovalidation for nil-activity departments legally required to follow controls: introduced a synthesis at each hierarchy level so active departments are validated normally while nil-activity entities are auto-validated; fixed an ordering defect by enforcing child-before-parent validation.</li>
+              <li>Technical point of contact for the month-long quarterly certification campaign (2,000 employees using the application in real time): owned production deployment, PostgreSQL data backup and validation, and live issue triage, resolving all reported incidents.</li>
+              <li>Wrote unit tests in JUnit and Mockito; executed pre-campaign dry runs on a 30&ndash;40% data subset with user validation before each live campaign.</li>
+              <li>Used GitHub Copilot for writing tests, refactoring, debugging, and code reviews.</li>
+            </ul>
+          </article>
+
+          <!-- Role 5: Société Générale (Intern) -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">Société Générale</h3>
+              <span class="card-meta">Feb 2024 &ndash; Aug 2024 &bull; Bengaluru</span>
+            </div>
+            <p><em>Software Engineering Intern</em></p>
+            <ul>
+              <li>Audited internal enterprise applications for unsecured API routes; added authorization layers and built custom role-based access control.</li>
+              <li>Built CI/CD deployment tooling with Jenkins and GitHub Actions, reducing build and release cycle times by ~20%.</li>
             </ul>
           </article>
         </div>
@@ -91,9 +111,13 @@
       <section style="margin-top: var(--spacing-xl);">
         <h2>Skills</h2>
         <div class="card">
-          <p><strong>Social &amp; content:</strong> Instagram, Reels, blog writing, event promotion.</p>
-          <p><strong>Events &amp; ticketing:</strong> District, BookMyShow, Offlyn, Thumpn, Razorpay, front of house, festival and venue outreach.</p>
-          <p style="margin-bottom: 0;"><strong>Web:</strong> Eleventy, Cloudflare, React, Socket.io, Git, Google Sheets and Forms.</p>
+          <p><strong>Languages:</strong> Java 21, JavaScript (ES6+), SQL, HTML5, CSS3.</p>
+          <p><strong>Frameworks &amp; Web:</strong> Spring Boot, React, Eleventy (11ty), REST APIs.</p>
+          <p><strong>Backend &amp; Data:</strong> PostgreSQL, API Authorization, Data Modeling &amp; Validation.</p>
+          <p><strong>DevOps &amp; Hosting:</strong> Kubernetes, Docker, Jenkins, GitHub Actions, Git, Cloudflare.</p>
+          <p><strong>Testing &amp; Practices:</strong> JUnit, Mockito, Agile/Scrum, Jira, GitHub Copilot.</p>
+          <p><strong>Events &amp; Ticketing:</strong> District, BookMyShow, Offlyn, Thumpn, Razorpay, front of house, festival outreach.</p>
+          <p style="margin-bottom: 0;"><strong>Social &amp; Media:</strong> Instagram growth, Reels production, blog writing, live event promotion.</p>
         </div>
       </section>
 

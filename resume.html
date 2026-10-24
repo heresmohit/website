@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mohit Gumber — Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.45in 0.55in;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #111111;
+      line-height: 1.35;
+      font-size: 9.6pt;
+      background: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+    a {
+      color: #111111;
+      text-decoration: none;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 0.85rem;
+    }
+    h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.2rem;
+    }
+    .contact-line {
+      font-size: 9.4pt;
+      color: #333333;
+      margin-bottom: 0.15rem;
+    }
+    .links-line {
+      font-size: 9.2pt;
+      color: #333333;
+    }
+    .sep {
+      margin: 0 0.35rem;
+      color: #777777;
+    }
+    section {
+      margin-bottom: 0.65rem;
+    }
+    h2 {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid #111111;
+      padding-bottom: 0.15rem;
+      margin-bottom: 0.4rem;
+    }
+    .summary-text {
+      text-align: left;
+      hyphens: auto;
+      color: #222222;
+      font-size: 9.4pt;
+      line-height: 1.4;
+    }
+    .item {
+      margin-bottom: 0.5rem;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9.6pt;
+      margin-bottom: 0.15rem;
+    }
+    .item-title {
+      font-weight: 700;
+      color: #111111;
+    }
+    .item-meta {
+      font-weight: 500;
+      color: #222222;
+      white-space: nowrap;
+    }
+    ul {
+      list-style-type: disc;
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.22rem;
+      color: #222222;
+      font-size: 9.2pt;
+      line-height: 1.36;
+      text-align: left;
+      hyphens: auto;
+    }
+    li strong {
+      color: #111111;
+    }
+    .skills-block p {
+      font-size: 9.2pt;
+      line-height: 1.35;
+      margin-bottom: 0.18rem;
+    }
+    .skills-block strong {
+      font-weight: 700;
+      color: #111111;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mohit Gumber</h1>
+    <div class="contact-line">
+      Bangalore<span class="sep">|</span>hey@mohitgumber.com
+    </div>
+    <div class="links-line">
+      github.com/heresmohit<span class="sep">|</span>linkedin.com/in/mohitgumber<span class="sep">|</span>improvlore.com
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary-text">
+      Full-stack software engineer with 2 years at Société Générale building enterprise financial systems (Java 21, Spring Boot, React, PostgreSQL). Engineered Concerto, an accounting control certification platform used by finance teams worldwide, including its month-long quarterly campaign with 2,000 users in real time. Experienced in CI/CD automation, API security and Kubernetes deployments.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Software Engineer, Société Générale</span>
+        <span class="item-meta">Sep 2024 &ndash; Sep 2026 | Bangalore</span>
+      </div>
+      <ul>
+        <li>Co-developed and maintained a portfolio of ~14 enterprise applications across Jira-based agile sprints; handled Kubernetes deployments across dev, int and prod environments.</li>
+        <li>Engineered Concerto (Java 21, Spring Boot, React, PostgreSQL), the quarterly control certification platform used by accounting teams in Paris and other global offices; built and evolved its multi-level certification workflow (employee verification, manager approval or anomaly flagging, escalation up the hierarchy) from user requests.</li>
+        <li>Developed anomaly views and KRI aggregation across multiple entities per department, rolled up the management hierarchy.</li>
+        <li>Built autovalidation for nil-activity departments legally required to follow controls: introduced a synthesis at each hierarchy level so departments with data are validated normally and the rest are auto-validated; fixed an ordering bug by enforcing child-before-parent validation across the parent-child hierarchy.</li>
+        <li>Technical point of contact for the month-long quarterly certification campaign (2,000 employees using the application in real time): owned production deployment, PostgreSQL data backup and validation, and live issue resolution, resolving all reported issues.</li>
+        <li>Wrote unit tests (JUnit, Mockito) and ran pre-campaign dry runs on a 30&ndash;40% data subset, with user validation, before each campaign.</li>
+        <li>Used GitHub Copilot in Concerto development for writing tests, refactoring, debugging and code review.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Software Engineering Intern, Société Générale</span>
+        <span class="item-meta">Feb 2024 &ndash; Aug 2024 | Bangalore</span>
+      </div>
+      <ul>
+        <li>Audited internal applications for unsecured API routes; added authorization and built custom roles to secure them.</li>
+        <li>Built CI/CD deployment tooling with Jenkins and GitHub Actions, reducing build and release cycle times by ~20%.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Web &amp; Operations Lead (part-time), Improvlore</span>
+        <span class="item-meta">Aug 2024 &ndash; Present | Bangalore</span>
+      </div>
+      <ul>
+        <li>Built and maintain improvlore.com (Eleventy static site on Cloudflare) as the community's public site and event entry point, plus a regularly updated blog at blog.improvlore.com.</li>
+        <li>Automated registration and attendance tracking through API integrations with Google Sheets and Forms, alongside District and BookMyShow ticketing.</li>
+        <li>Grew Instagram from 1,000 to 1,900 followers (+90%); programmed and ran 50+ events, many sold out (30-200 attendees).</li>
+        <li>Co-ideated and ran Turing Twist at BLR Hubba 2025, an AI-vs-improvisers show built on ChatGPT 4.5, coordinating directly with the venue team.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <p><strong>Languages:</strong> Java 21, JavaScript, SQL</p>
+      <p><strong>Frameworks:</strong> Spring Boot, React, Eleventy</p>
+      <p><strong>Backend &amp; Data:</strong> REST APIs, API authorization, PostgreSQL</p>
+      <p><strong>DevOps &amp; Hosting:</strong> Kubernetes, Jenkins, GitHub Actions, Git, Cloudflare</p>
+      <p><strong>Testing &amp; Practices:</strong> JUnit, Mockito, Agile/Scrum, Jira, GitHub Copilot</p>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 0;">
+    <h2>Education</h2>
+    <div class="item" style="margin-bottom: 0;">
+      <div class="item-header">
+        <span class="item-title">KLE Technological University, B.E. Computer Science and Engineering</span>
+        <span class="item-meta">2024</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

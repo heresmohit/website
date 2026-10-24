@@ -17,7 +17,7 @@ Secondary: Founders and hiring leads evaluating candidates for high-impact Commu
 
 ## Product Purpose
 
-Serve as a fast, authentic, proof-driven portfolio that showcases Mohit's ability to drive real-world attendance, scale social reach, and produce sold-out live experiences (such as 12-hour marathons and international festival tours).
+Serve as Mohit's personal web hub (clean homepage saying hi and directing visitors to the blog, socials, tech background, and creative portfolio) alongside a dedicated, authentic, proof-driven creative portfolio at `/creative-portfolio` that showcases Mohit's ability to drive real-world attendance, scale social reach, and produce sold-out live experiences (such as 12-hour marathons and international festival tours).
 
 ## Positioning
 
@@ -39,8 +39,7 @@ Serve as a fast, authentic, proof-driven portfolio that showcases Mohit's abilit
 ## Brand Commitments
 
 - **Tone**: Authentic, grounded, energetic yet understated (quiet luxury and editorial restraint over noisy neon gimmicks).
-- **Identity**: Mohit Gumber / Improv Lore community producer.
-- **Channels**: Improv Lore ([improvlore.com](https://improvlore.com), [@Improvlore](https://www.youtube.com/@Improvlore), [@improvlore](https://instagram.com/improvlore)), GitHub ([github.com/heresmohit](https://github.com/heresmohit)), Email (`hey@mohitgumber.com`).
+- **Channels**: Personal Blog ([heresmohit.bearblog.dev](https://heresmohit.bearblog.dev/)), Instagram ([@heresmohit](https://instagram.com/heresmohit)), GitHub ([github.com/heresmohit](https://github.com/heresmohit)), Email (`hey@mohitgumber.com`), Improv Lore ([improvlore.com](https://improvlore.com), [@Improvlore](https://www.youtube.com/@Improvlore)).
 
 ## Evidence on Hand
 

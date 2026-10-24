@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Portfolio — Mohit Gumber</title>
+  <meta name="description" content="Technical portfolio of Mohit Gumber: Full-stack software engineer with experience in enterprise financial systems (Java 21, Spring Boot, React, PostgreSQL), Kubernetes, and web tooling.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav-container">
+        <a href="../index.html" class="site-title">Mohit Gumber</a>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../portfolio/">Portfolio</a></li>
+            <li><a href="index.html" class="active" aria-current="page">Tech</a></li>
+            <li><a href="../experience.html">Experience</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="https://heresmohit.bearblog.dev/" target="_blank" rel="noopener noreferrer" class="external">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h1>Tech Portfolio</h1>
+        <p class="subtitle">Full-stack software engineer &bull; Enterprise financial systems, backend architecture, and web tooling</p>
+
+        <div class="card" style="margin-bottom: var(--spacing-lg);">
+          <p class="intro-lead">
+            I'm a full-stack software engineer with 2 years of experience at Société Générale building enterprise financial systems in Java 21, Spring Boot, React, and PostgreSQL. 
+            I focus on backend reliability, multi-level workflow engines, and automated deployment pipelines, alongside building fast web tools for community initiatives.
+          </p>
+          <div class="card-links" style="margin-top: var(--spacing-sm);">
+            <a href="mohit-gumber-resume.pdf" download>Download Resume (PDF) &darr;</a>
+          </div>
+        </div>
+
+        <!-- Enterprise Financial Systems at Société Générale -->
+        <h2>Enterprise Systems (Société Générale)</h2>
+        <div class="card-list">
+          
+          <!-- Project 1: Concerto -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">Concerto &mdash; Accounting Control Certification Platform</h3>
+              <span class="card-meta">Sep 2024 &ndash; Sep 2026 &bull; Production</span>
+            </div>
+            <p class="card-description">
+              Quarterly accounting control certification platform used by finance and accounting teams in Paris and global offices worldwide.
+            </p>
+            <ul>
+              <li><strong>Multi-Level Certification Workflows:</strong> Built and evolved the multi-level certification engine (employee verification, manager approval or anomaly flagging, escalation up the management chain) based on user and compliance requests.</li>
+              <li><strong>Anomaly Views &amp; KRI Aggregation:</strong> Developed real-time anomaly tracking and Key Risk Indicator (KRI) roll-up views across multiple business entities per department up the management hierarchy.</li>
+              <li><strong>Nil-Activity Autovalidation Engine:</strong> Designed autovalidation for nil-activity departments legally required to adhere to accounting controls: introduced synthesis at each hierarchy level so active departments are validated normally while nil-activity entities auto-validate; resolved an ordering bug by strictly enforcing child-before-parent validation across the hierarchy.</li>
+              <li><strong>Campaign Execution (2,000 Users):</strong> Technical point of contact for the month-long quarterly certification campaign with 2,000 employees using the application in real time; owned production deployment, PostgreSQL data backup and validation, and live issue triage, resolving all reported incidents.</li>
+              <li><strong>Quality Assurance &amp; Dry Runs:</strong> Wrote automated test suites in JUnit and Mockito; executed pre-campaign dry runs on a 30&ndash;40% data subset with user validation prior to live campaign rollouts.</li>
+              <li><strong>Developer Tooling:</strong> Utilized GitHub Copilot for test generation, refactoring, code reviews, and debugging.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Java 21</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">React</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">JUnit</span>
+              <span class="tag">Mockito</span>
+              <span class="tag">GitHub Copilot</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Enterprise Portfolio & Kubernetes -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">Enterprise Portfolio &amp; Kubernetes Deployments</h3>
+              <span class="card-meta">Société Générale &bull; 2024 &ndash; 2026</span>
+            </div>
+            <p class="card-description">
+              Maintained enterprise financial applications and managed containerized deployments across multi-stage environments.
+            </p>
+            <ul>
+              <li>Co-developed and maintained a portfolio of ~14 enterprise applications across Jira-based agile sprints.</li>
+              <li>Handled Kubernetes deployments across dev, integration, and production environments.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Agile/Scrum</span>
+              <span class="tag">Jira</span>
+            </div>
+          </article>
+
+          <!-- Project 3: API Security & CI/CD -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">API Security Audits &amp; CI/CD Pipelines</h3>
+              <span class="card-meta">Feb 2024 &ndash; Aug 2024 &bull; Intern</span>
+            </div>
+            <p class="card-description">
+              Infrastructure, security auditing, and deployment speed optimizations across internal tools.
+            </p>
+            <ul>
+              <li>Audited internal enterprise applications for unsecured API endpoints; implemented authorization layers and built custom role-based access control.</li>
+              <li>Engineered CI/CD deployment tooling using Jenkins and GitHub Actions, reducing build and release cycle times by ~20%.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">API Security</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">CI/CD</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Web Tooling & Community Projects -->
+        <h2 style="margin-top: var(--spacing-xl);">Web Tooling &amp; Creative Tech</h2>
+        <div class="card-list">
+          
+          <!-- Web Tool 1: Improv Lore Website -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">improvlore.com &amp; Blog Platform</h3>
+              <span class="card-meta">Eleventy &bull; Cloudflare Pages</span>
+            </div>
+            <p class="card-description">
+              Built and maintain <a href="https://improvlore.com" target="_blank" rel="noopener noreferrer">improvlore.com</a> as the community's public site and event entry point, with an event calendar and regularly updated blog at <a href="https://blog.improvlore.com" target="_blank" rel="noopener noreferrer">blog.improvlore.com</a>.
+            </p>
+            <ul>
+              <li>Static-first architecture built with Eleventy (11ty) and hosted on Cloudflare Pages for instant loads and zero maintenance overhead.</li>
+              <li>Over 3,000 unique visitors in six months with weekly recaps and community essays published since June 2026.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Eleventy</span>
+              <span class="tag">Cloudflare</span>
+              <span class="tag">HTML5/CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Git</span>
+            </div>
+            <div class="card-links">
+              <a href="https://improvlore.com" target="_blank" rel="noopener noreferrer">Visit improvlore.com ↗</a>
+              <a href="https://blog.improvlore.com" target="_blank" rel="noopener noreferrer">Read the Blog ↗</a>
+            </div>
+          </article>
+
+          <!-- Web Tool 2: Ticketing Automations -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">Ticketing &amp; Registration Automation Engine</h3>
+              <span class="card-meta">Community Operations</span>
+            </div>
+            <p class="card-description">
+              Automated attendee registration and reconciliation across multi-channel ticketing systems.
+            </p>
+            <ul>
+              <li>Integrated APIs connecting Google Sheets and Forms with District and BookMyShow platforms.</li>
+              <li>Streamlined check-in workflows and attendee tracking for 50+ live shows and workshops (30 to 200 attendees each).</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">API Integration</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Razorpay</span>
+            </div>
+          </article>
+
+          <!-- Web Tool 3: Turing Twist -->
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">Turing Twist &mdash; AI Stage Engine at BLR Hubba 2025</h3>
+              <span class="card-meta">Interactive Live System</span>
+            </div>
+            <p class="card-description">
+              Co-ideated and engineered <em>Turing Twist</em>, an interactive live show pairing human improvisers against AI in real time.
+            </p>
+            <ul>
+              <li>Integrated ChatGPT 4.5 prompting workflows to generate live onstage comedic prompts and scene constraints.</li>
+              <li>Coordinated execution directly with venue and festival technical teams.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">OpenAI API</span>
+              <span class="tag">Live Performance Tech</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Technical Skills Matrix -->
+        <h2 style="margin-top: var(--spacing-xl);">Technical Skills</h2>
+        <div class="card">
+          <p><strong>Languages:</strong> Java 21, JavaScript (ES6+), SQL, HTML5, CSS3</p>
+          <p><strong>Frameworks &amp; Web:</strong> Spring Boot, React, Eleventy (11ty), REST APIs</p>
+          <p><strong>Backend &amp; Data:</strong> PostgreSQL, API Authorization, Data Modeling &amp; Validation</p>
+          <p><strong>DevOps &amp; Infrastructure:</strong> Kubernetes, Docker, Jenkins, GitHub Actions, Git, Cloudflare</p>
+          <p style="margin-bottom: 0;"><strong>Testing &amp; Workflows:</strong> JUnit, Mockito, GitHub Copilot, Agile/Scrum, Jira</p>
+        </div>
+
+        <!-- Education -->
+        <h2 style="margin-top: var(--spacing-xl);">Education</h2>
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">KLE Technological University</h3>
+            <span class="card-meta">Graduated 2024</span>
+          </div>
+          <p class="card-description">B.E. in Computer Science and Engineering</p>
+        </div>
+
+        <!-- Online Profiles -->
+        <h2 style="margin-top: var(--spacing-xl);">Code &amp; Profiles</h2>
+        <div class="card">
+          <div class="card-links" style="margin-top: 0;">
+            <a href="mohit-gumber-resume.pdf" download>Download Resume (PDF) &darr;</a>
+            <a href="https://github.com/heresmohit" target="_blank" rel="noopener noreferrer">GitHub (github.com/heresmohit) ↗</a>
+            <a href="https://linkedin.com/in/mohitgumber" target="_blank" rel="noopener noreferrer">LinkedIn (linkedin.com/in/mohitgumber) ↗</a>
+            <a href="mailto:hey@mohitgumber.com">hey@mohitgumber.com &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Mohit Gumber</span>
+      <span><a href="../index.html">&larr; Back to Home</a></span>
+    </footer>
+  </div>
+</body>
+</html>
