@@ -6,7 +6,7 @@
 :root {
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  
+
   --bg-color: #ffffff;
   --text-color: #111111;
   --text-muted: #555555;
@@ -21,7 +21,7 @@
   --tag-text: #222222;
   --selection-bg: #dbeafe;
   --selection-text: #0f172a;
-  
+
   --max-width: 780px;
   --spacing-xs: 0.25rem;
   --spacing-sm: 0.5rem;
@@ -456,6 +456,15 @@ a.external::after {
   font-size: 0.95rem;
 }
 
+.subsection-title {
+  margin-block: 1.35rem 0;
+  padding-block-end: 0.45rem;
+  border-block-end: 1px solid var(--border-color);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
 .work-list {
   display: flex;
   flex-direction: column;
@@ -485,8 +494,10 @@ a.external::after {
   min-inline-size: 0;
 }
 
-.work-aside h3 {
+.work-aside h3,
+.work-aside h4 {
   font-size: 1.02rem;
+  font-weight: 600;
   line-height: 1.35;
   margin-block-end: 0.25rem;
 }
