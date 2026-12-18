@@ -6,7 +6,7 @@
 :root {
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-
+  
   --bg-color: #ffffff;
   --text-color: #111111;
   --text-muted: #555555;
@@ -21,7 +21,7 @@
   --tag-text: #222222;
   --selection-bg: #dbeafe;
   --selection-text: #0f172a;
-
+  
   --max-width: 780px;
   --spacing-xs: 0.25rem;
   --spacing-sm: 0.5rem;
